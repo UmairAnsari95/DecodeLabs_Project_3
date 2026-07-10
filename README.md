@@ -1,4 +1,4 @@
-```markdown
+
 # 📊 E-Commerce Orders — SQL Data Analysis
 
 ## 🚀 Project Overview
@@ -162,7 +162,7 @@ Possible enhancements for this project:
 
 # 👨‍💻 Author
 
-Umair Sajid
+Umair Ansari
 
 Aspiring Data Analyst | SQL | Python | Excel | Business Analytics
 
