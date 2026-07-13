@@ -166,6 +166,4 @@ Umair Ansari
 
 Aspiring Data Analyst | SQL | Python | Excel | Business Analytics
 
-🔗 LinkedIn: Add your profile link  
-🔗 GitHub: Add your profile link
 ```
